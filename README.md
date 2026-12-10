@@ -69,6 +69,9 @@ All values update dynamically to simulate a living vault environment.
 
 ### Boot Sequence
 
+<img width="694" height="430" alt="image" src="https://github.com/user-attachments/assets/e7330f22-62a6-4c8a-9bcc-02607179a8fd" />
+
+
 ```text
 VAULT-TEC INDUSTRIES
 
